@@ -1,0 +1,106 @@
+.page { padding: 48px 0; min-height: 70vh; background: #f8f8f8; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+.title { font-size: 32px; font-weight: 800; color: #111; margin-bottom: 32px; }
+.loading { text-align: center; padding: 80px; font-size: 16px; color: #666; }
+
+.layout { display: grid; grid-template-columns: 260px 1fr; gap: 32px; }
+
+.sidebar {
+  background: #fff;
+  border-radius: 4px;
+  padding: 32px 24px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  text-align: center;
+  height: fit-content;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  background: #FF6B00;
+  color: #fff;
+  font-size: 28px;
+  font-weight: 800;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.name { font-size: 18px; font-weight: 700; color: #111; margin-bottom: 4px; }
+.email { font-size: 13px; color: #888; margin-bottom: 24px; }
+
+.nav { display: flex; flex-direction: column; gap: 4px; }
+.navLink {
+  display: block;
+  padding: 10px 16px;
+  border-radius: 2px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  text-align: left;
+  transition: all 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.navLink:hover { background: #f8f8f8; color: #FF6B00; }
+
+.logoutBtn {
+  display: block;
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: 2px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #e53e3e;
+  text-align: left;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  transition: all 0.2s;
+  margin-top: 8px;
+}
+.logoutBtn:hover { background: #fff5f5; }
+
+.content { display: flex; flex-direction: column; gap: 24px; }
+
+.section {
+  background: #fff;
+  border-radius: 4px;
+  padding: 32px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+.section h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.infoGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+.infoItem label { font-size: 11px; font-weight: 700; color: #999; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 4px; }
+.infoItem p { font-size: 15px; font-weight: 600; color: #111; }
+
+.quickLinks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.quickCard {
+  background: #fff;
+  border-radius: 4px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  transition: all 0.2s;
+  text-align: center;
+}
+.quickCard:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+.quickIcon { font-size: 28px; display: block; margin-bottom: 8px; }
+.quickCard h4 { font-size: 15px; font-weight: 700; color: #111; margin-bottom: 4px; }
+.quickCard p { font-size: 12px; color: #888; }
+
+@media (max-width: 768px) {
+  .layout { grid-template-columns: 1fr; }
+  .quickLinks { grid-template-columns: 1fr; }
+}

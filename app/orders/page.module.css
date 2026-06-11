@@ -1,0 +1,118 @@
+.page {
+  padding: 60px 0;
+  min-height: 80vh;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.loading {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 18px;
+}
+
+.empty {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.empty h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+  color: #1a1a1a;
+}
+
+.empty p {
+  color: #666;
+  font-size: 16px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #1a1a1a;
+}
+
+.orders {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.order {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.orderHeader h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #1a1a1a;
+}
+
+.orderHeader p {
+  font-size: 14px;
+  color: #666;
+}
+
+.status {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.processing {
+  background: #cce5ff;
+  color: #004085;
+}
+
+.status.shipped {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.status.delivered {
+  background: #d4edda;
+  color: #155724;
+}
+
+.orderDetails p {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #666;
+}
+
+.orderDetails strong {
+  color: #1a1a1a;
+}
+
+.address {
+  margin-top: 8px;
+  padding: 12px;
+  background: #f8f8f8;
+  border-radius: 6px;
+  line-height: 1.6;
+}

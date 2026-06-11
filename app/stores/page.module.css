@@ -1,0 +1,14 @@
+.page { min-height: 70vh; }
+.banner { background: #111; color: #fff; text-align: center; padding: 64px 24px; }
+.banner h1 { font-size: 40px; font-weight: 800; margin-bottom: 8px; }
+.banner p { font-size: 16px; color: #aaa; }
+.container { max-width: 1200px; margin: 0 auto; padding: 48px 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+.card { background: #fff; border-radius: 4px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); transition: transform 0.2s, box-shadow 0.2s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+.cardHeader { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.icon { font-size: 20px; }
+.cardHeader h3 { font-size: 20px; font-weight: 700; color: #111; }
+.address { font-size: 14px; color: #444; margin-bottom: 8px; line-height: 1.5; }
+.phone { font-size: 14px; color: #FF6B00; font-weight: 600; margin-bottom: 8px; }
+.hours { font-size: 12px; color: #888; }

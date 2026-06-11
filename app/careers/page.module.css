@@ -1,0 +1,17 @@
+.page { min-height: 70vh; }
+.banner { background: #111; color: #fff; text-align: center; padding: 64px 24px; }
+.banner h1 { font-size: 40px; font-weight: 800; margin-bottom: 8px; }
+.banner p { font-size: 16px; color: #aaa; }
+.container { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+.intro { margin-bottom: 48px; }
+.intro h2 { font-size: 28px; font-weight: 800; color: #111; margin-bottom: 12px; }
+.intro p { font-size: 15px; color: #555; line-height: 1.7; }
+.subheading { font-size: 20px; font-weight: 700; color: #111; margin-bottom: 20px; }
+.jobs { display: flex; flex-direction: column; gap: 16px; }
+.jobCard { background: #fff; border-radius: 4px; padding: 24px 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.jobInfo h4 { font-size: 17px; font-weight: 700; color: #111; margin-bottom: 8px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tags span { background: #f0f0f0; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; color: #555; }
+.applyBtn { background: #FF6B00; color: #fff; padding: 10px 24px; border-radius: 2px; font-weight: 700; font-size: 13px; text-transform: uppercase; white-space: nowrap; transition: background 0.2s; }
+.applyBtn:hover { background: #e55f00; }
+@media (max-width: 600px) { .jobCard { flex-direction: column; align-items: flex-start; } }

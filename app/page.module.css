@@ -1,0 +1,921 @@
+.home {
+  background: #FFFFFF;
+}
+
+/* Announcement Bar */
+.announcementBar {
+  background: #111111;
+  color: #FFFFFF;
+  overflow: hidden;
+  padding: 12px 0;
+}
+
+.announcements {
+  display: flex;
+  gap: 48px;
+  animation: scroll 20s linear infinite;
+  white-space: nowrap;
+}
+
+.announcements span {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 700px;
+  display: flex;
+  align-items: center;
+  background: #F8F8F8;
+  overflow: hidden;
+}
+
+.heroSlide {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 80px;
+  width: 100%;
+}
+
+.badge {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #FF6B00;
+  color: #FFFFFF;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 32px;
+  text-transform: uppercase;
+}
+
+.heroContent h1 {
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 24px;
+  color: #111111;
+  letter-spacing: -2px;
+}
+
+.heroContent h1 span {
+  color: #FF6B00;
+}
+
+.heroContent p {
+  font-size: 18px;
+  color: #666666;
+  margin-bottom: 48px;
+  max-width: 580px;
+  line-height: 1.7;
+}
+
+.heroActions {
+  display: flex;
+  gap: 16px;
+}
+
+.heroBtnPrimary {
+  padding: 18px 48px;
+  background: #111111;
+  color: #FFFFFF;
+  border-radius: 2px;
+  font-weight: 700;
+  font-size: 15px;
+  transition: all 0.3s;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.heroBtnPrimary:hover {
+  background: #FF6B00;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.heroBtnSecondary {
+  padding: 18px 48px;
+  background: transparent;
+  color: #111111;
+  border: 2px solid #111111;
+  border-radius: 2px;
+  font-weight: 700;
+  font-size: 15px;
+  transition: all 0.3s;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.heroBtnSecondary:hover {
+  background: #111111;
+  color: #FFFFFF;
+}
+
+.heroImage {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 55%;
+  height: 100%;
+  clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+/* Statistics */
+.stats {
+  background: #111111;
+  padding: 60px 0;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 60px;
+}
+
+.statItem {
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.statItem h3 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #FF6B00;
+  margin-bottom: 8px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.statItem p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Section Styles */
+.section {
+  padding: 100px 0;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 56px;
+}
+
+.sectionHeader h2 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #111111;
+  margin-bottom: 8px;
+  letter-spacing: -1px;
+}
+
+.sectionHeader p {
+  font-size: 16px;
+  color: #666666;
+}
+
+.label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  color: #FF6B00;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.viewAll {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  background: #111111;
+  color: #FFFFFF;
+  border-radius: 2px;
+  font-weight: 700;
+  font-size: 13px;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.viewAll:hover {
+  background: #FF6B00;
+  transform: translateX(4px);
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Shop by Sports */
+.shopBySports {
+  padding: 100px 0;
+  background: #FFFFFF;
+}
+
+.sportsGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+}
+
+.sportCard {
+  display: block;
+  position: relative;
+  height: 240px;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sportCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.sportImage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.sportImage img {
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sportCard:hover .sportImage img {
+  transform: scale(1.1);
+}
+
+.sportOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24px;
+  background: linear-gradient(to top, rgba(0,0,0,0.95), transparent);
+  color: #FFFFFF;
+}
+
+.sportOverlay h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.exploreBtn {
+  font-size: 13px;
+  font-weight: 600;
+  color: #FF6B00;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.3s;
+}
+
+.sportCard:hover .exploreBtn {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Collections */
+.collections {
+  padding: 100px 0;
+  background: #F8F8F8;
+}
+
+.collectionsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+
+.collectionCard {
+  position: relative;
+  height: 480px;
+  border-radius: 8px;
+  overflow: hidden;
+  display: block;
+  transition: all 0.4s;
+}
+
+.collectionCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.collectionCard img {
+  transition: transform 0.6s;
+}
+
+.collectionCard:hover img {
+  transform: scale(1.05);
+}
+
+.collectionContent {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 40px;
+  background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+  color: #FFFFFF;
+}
+
+.collectionContent h3 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #FFFFFF;
+}
+
+.collectionContent p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 16px;
+}
+
+.shopLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #FF6B00;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Brands */
+.brands {
+  padding: 80px 0;
+  background: #FFFFFF;
+  border-top: 1px solid #E5E5E5;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.brandsSlider {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brandItem {
+  opacity: 0.4;
+  transition: opacity 0.3s;
+}
+
+.brandItem:hover {
+  opacity: 1;
+}
+
+.brandLogo {
+  font-size: 24px;
+  font-weight: 800;
+  color: #111111;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Flash Sale */
+.flashSale {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #FF6B00 0%, #ff8533 100%);
+  color: #FFFFFF;
+}
+
+.flashHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 56px;
+}
+
+.flashBadge {
+  display: inline-block;
+  padding: 10px 20px;
+  background: rgba(0,0,0,0.3);
+  color: #FFFFFF;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.flashHeader h2 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #FFFFFF;
+}
+
+.flashHeader p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.9);
+}
+
+.countdown {
+  display: flex;
+  gap: 16px;
+}
+
+.timeBox {
+  text-align: center;
+  background: rgba(0,0,0,0.2);
+  padding: 20px 24px;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+  min-width: 100px;
+}
+
+.timeBox span {
+  display: block;
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 8px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.timeBox label {
+  font-size: 12px;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Athlete Campaign */
+.athleteCampaign {
+  background: #111111;
+  color: #FFFFFF;
+}
+
+.campaignContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.campaignText {
+  padding: 120px 80px;
+}
+
+.athleteBadge {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #FF6B00;
+  color: #FFFFFF;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 32px;
+  text-transform: uppercase;
+}
+
+.campaignText h2 {
+  font-size: 56px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 32px;
+  color: #FFFFFF;
+  letter-spacing: -1px;
+}
+
+.campaignText p {
+  font-size: 20px;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 24px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.athleteName {
+  display: block;
+  font-size: 14px;
+  color: #FF6B00;
+  font-weight: 700;
+  margin-bottom: 48px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.campaignBtn {
+  display: inline-block;
+  padding: 18px 48px;
+  background: #FF6B00;
+  color: #FFFFFF;
+  border-radius: 2px;
+  font-weight: 700;
+  font-size: 15px;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.campaignBtn:hover {
+  background: #FFFFFF;
+  color: #111111;
+}
+
+.campaignImage {
+  position: relative;
+  height: 100%;
+  min-height: 600px;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 100px 0;
+  background: #F8F8F8;
+}
+
+.testimonialsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.testimonialCard {
+  background: #FFFFFF;
+  padding: 40px;
+  border-radius: 8px;
+  transition: all 0.3s;
+  border: 1px solid #E5E5E5;
+}
+
+.testimonialCard:hover {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transform: translateY(-4px);
+}
+
+.rating {
+  color: #FFB800;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.testimonialCard p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666666;
+  margin-bottom: 24px;
+}
+
+.author {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.author strong {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.author span {
+  font-size: 13px;
+  color: #999999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Instagram */
+.instagram {
+  padding: 100px 0;
+  background: #FFFFFF;
+}
+
+.instagramGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.instagramCard {
+  position: relative;
+  padding-bottom: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  display: block;
+}
+
+.instagramCard:hover .instagramOverlay {
+  opacity: 1;
+}
+
+.instagramOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.followBtn {
+  display: inline-block;
+  padding: 16px 40px;
+  background: #111111;
+  color: #FFFFFF;
+  border-radius: 2px;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s;
+  margin: 0 auto;
+  display: block;
+  width: fit-content;
+}
+
+.followBtn:hover {
+  background: #FF6B00;
+}
+
+/* Newsletter */
+.newsletter {
+  padding: 100px 0;
+  background: #111111;
+  color: #FFFFFF;
+}
+
+.newsletterContent {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.newsletterContent h2 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: #FFFFFF;
+}
+
+.newsletterContent p {
+  font-size: 18px;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 40px;
+}
+
+.newsletterForm {
+  display: flex;
+  gap: 12px;
+  max-width: 600px;
+  margin: 0 auto 24px;
+}
+
+.newsletterForm input {
+  flex: 1;
+  padding: 20px 24px;
+  border: 2px solid rgba(255,255,255,0.2);
+  border-radius: 2px;
+  background: rgba(255,255,255,0.1);
+  color: #FFFFFF;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.newsletterForm input::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+.newsletterForm input:focus {
+  border-color: #FF6B00;
+  background: rgba(255,255,255,0.15);
+}
+
+.newsletterForm button {
+  padding: 20px 40px;
+  background: #FF6B00;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 2px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.newsletterForm button:hover {
+  background: #FFFFFF;
+  color: #111111;
+}
+
+.newsletterBenefits {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Footer */
+.footer {
+  background: #1a1a1a;
+  color: rgba(255,255,255,0.8);
+  padding: 80px 0 0;
+}
+
+.footerMain {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 80px;
+  padding-bottom: 60px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.footerBrand h3 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 16px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footerBrand h3 span {
+  color: #FF6B00;
+}
+
+.footerBrand p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 24px;
+  color: rgba(255,255,255,0.6);
+}
+
+.socialLinks {
+  display: flex;
+  gap: 12px;
+}
+
+.socialLinks a {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  transition: all 0.3s;
+  color: rgba(255,255,255,0.8);
+}
+
+.socialLinks a:hover {
+  background: #FF6B00;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.footerLinks {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footerCol h4 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footerCol a {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+  color: rgba(255,255,255,0.6);
+}
+
+.footerCol a:hover {
+  color: #FF6B00;
+}
+
+.footerBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 0;
+}
+
+.footerBottomLeft {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.footerBottom p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+}
+
+.footerBottomLinks {
+  display: flex;
+  gap: 24px;
+}
+
+.footerBottomLinks a {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  transition: color 0.3s;
+}
+
+.footerBottomLinks a:hover {
+  color: #FF6B00;
+}
+
+.paymentMethods {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+}
+
+.paymentIcons {
+  display: flex;
+  gap: 16px;
+}
+
+@media (max-width: 1200px) {
+  .heroContent h1 { font-size: 56px; }
+  .productGrid { grid-template-columns: repeat(3, 1fr); }
+  .sportsGrid { grid-template-columns: repeat(3, 1fr); }
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .hero { height: auto; padding: 80px 0; }
+  .heroContent { padding: 0 24px; }
+  .heroContent h1 { font-size: 36px; }
+  .heroImage { display: none; }
+  .productGrid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .sportsGrid { grid-template-columns: repeat(2, 1fr); }
+  .collectionsGrid { grid-template-columns: 1fr; }
+  .brandsSlider { flex-wrap: wrap; gap: 32px; }
+  .flashHeader { flex-direction: column; gap: 24px; }
+  .campaignContent { grid-template-columns: 1fr; }
+  .campaignImage { min-height: 400px; }
+  .testimonialsGrid { grid-template-columns: 1fr; }
+  .instagramGrid { grid-template-columns: repeat(3, 1fr); }
+  .newsletterForm { flex-direction: column; }
+  .newsletterBenefits { flex-wrap: wrap; gap: 16px; }
+  .footerMain { grid-template-columns: 1fr; gap: 40px; }
+  .footerLinks { grid-template-columns: repeat(2, 1fr); }
+  .footerBottom { flex-direction: column; gap: 24px; text-align: center; }
+  .footerBottomLeft { flex-direction: column; }
+  .paymentMethods { flex-direction: column; }
+}

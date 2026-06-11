@@ -1,0 +1,10 @@
+.page { min-height: 70vh; }
+.banner { background: #111; color: #fff; text-align: center; padding: 56px 24px; }
+.banner h1 { font-size: 36px; font-weight: 800; margin-bottom: 6px; }
+.banner p { font-size: 15px; color: #aaa; }
+.container { max-width: 1000px; margin: 0 auto; padding: 48px 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 40px; }
+.section h2 { font-size: 14px; font-weight: 800; color: #FF6B00; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid #FF6B00; }
+.section ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.section a { font-size: 14px; color: #444; font-weight: 500; transition: color 0.2s; }
+.section a:hover { color: #FF6B00; }

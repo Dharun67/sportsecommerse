@@ -1,0 +1,9 @@
+.page { min-height: 70vh; }
+.banner { background: #111; color: #fff; text-align: center; padding: 48px 24px; }
+.banner h1 { font-size: 36px; font-weight: 800; margin-bottom: 4px; }
+.banner p { font-size: 14px; color: #aaa; }
+.container { max-width: 800px; margin: 0 auto; padding: 48px 24px; }
+.content { display: flex; flex-direction: column; gap: 32px; }
+.content section h2 { font-size: 18px; font-weight: 700; color: #111; margin-bottom: 10px; }
+.content section p { font-size: 14px; color: #555; line-height: 1.8; }
+.content section a { color: #FF6B00; font-weight: 600; }

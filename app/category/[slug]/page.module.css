@@ -1,0 +1,76 @@
+.page {
+  min-height: 80vh;
+  background: #F8F8F8;
+}
+
+.banner {
+  background: linear-gradient(135deg, #111111 0%, #2d2d2d 100%);
+  padding: 60px 0;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #FFFFFF;
+}
+
+.banner p {
+  font-size: 18px;
+  color: rgba(255,255,255,0.9);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.content {
+  padding: 60px 0;
+}
+
+.header {
+  margin-bottom: 32px;
+}
+
+.header p {
+  font-size: 16px;
+  color: #666666;
+  font-weight: 500;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.empty {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.empty h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+  color: #111111;
+}
+
+.empty p {
+  color: #666666;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .banner h1 {
+    font-size: 32px;
+  }
+  
+  .productGrid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+  }
+}

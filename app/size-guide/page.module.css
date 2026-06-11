@@ -1,0 +1,12 @@
+.page { min-height: 70vh; }
+.banner { background: #111; color: #fff; text-align: center; padding: 64px 24px; }
+.banner h1 { font-size: 40px; font-weight: 800; margin-bottom: 8px; }
+.banner p { font-size: 16px; color: #aaa; }
+.container { max-width: 900px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 48px; }
+.section h2 { font-size: 24px; font-weight: 800; color: #111; margin-bottom: 20px; }
+.tableWrapper { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.table th { background: #111; color: #fff; padding: 12px 20px; text-align: left; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+.table td { padding: 12px 20px; border-bottom: 1px solid #f0f0f0; font-size: 14px; color: #333; }
+.table tr:hover td { background: #f8f8f8; }
+.tip { background: #fff8f4; border-left: 4px solid #FF6B00; padding: 16px 20px; border-radius: 2px; font-size: 14px; color: #444; line-height: 1.6; }
