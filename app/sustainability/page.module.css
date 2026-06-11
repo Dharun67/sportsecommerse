@@ -9,5 +9,5 @@
 .card h3 { font-size: 16px; font-weight: 700; color: #111; margin-bottom: 12px; }
 .card p { font-size: 14px; color: #666; line-height: 1.6; }
 .quote { text-align: center; background: #f8f8f8; border-radius: 4px; padding: 40px; }
-blockquote { font-size: 20px; font-style: italic; color: #333; margin-bottom: 12px; line-height: 1.6; }
-cite { font-size: 14px; color: #FF6B00; font-weight: 600; }
+.quote blockquote { font-size: 20px; font-style: italic; color: #333; margin-bottom: 12px; line-height: 1.6; }
+.quote cite { font-size: 14px; color: #FF6B00; font-weight: 600; }
