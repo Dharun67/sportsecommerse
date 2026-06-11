@@ -3,15 +3,18 @@ import connectDB from '@/lib/mongodb';
 import ProductModel from '@/models/Product';
 import styles from './page.module.css';
 
+export const dynamic = 'force-dynamic';
+
 async function getCategoryProducts(slug: string) {
   await connectDB();
   const products = await ProductModel.find({ category: slug }).lean();
   return JSON.parse(JSON.stringify(products));
 }
 
-export default async function CategoryPage({ params }: { params: { slug: string } }) {
-  const products = await getCategoryProducts(params.slug);
-  const categoryName = params.slug.charAt(0).toUpperCase() + params.slug.slice(1);
+export default async function CategoryPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const products = await getCategoryProducts(slug);
+  const categoryName = slug.charAt(0).toUpperCase() + slug.slice(1);
 
   return (
     <div className={styles.page}>

@@ -3,6 +3,8 @@ import connectDB from '@/lib/mongodb';
 import ProductModel from '@/models/Product';
 import styles from './page.module.css';
 
+export const dynamic = 'force-dynamic';
+
 async function getProducts(searchParams: any) {
   await connectDB();
   
@@ -20,13 +22,14 @@ async function getProducts(searchParams: any) {
   return JSON.parse(JSON.stringify(products));
 }
 
-export default async function ProductsPage({ searchParams }: { searchParams: any }) {
-  const products = await getProducts(searchParams);
+export default async function ProductsPage({ searchParams }: { searchParams: Promise<any> }) {
+  const resolvedParams = await searchParams;
+  const products = await getProducts(resolvedParams);
   
-  const title = searchParams.category 
-    ? `${searchParams.category.charAt(0).toUpperCase() + searchParams.category.slice(1)} Products`
-    : searchParams.search
-    ? `Search Results for "${searchParams.search}"`
+  const title = resolvedParams.category 
+    ? `${resolvedParams.category.charAt(0).toUpperCase() + resolvedParams.category.slice(1)} Products`
+    : resolvedParams.search
+    ? `Search Results for "${resolvedParams.search}"`
     : 'All Products';
 
   return (

@@ -6,6 +6,9 @@ import ProductModel from '@/models/Product';
 import CategoryModel from '@/models/Category';
 import styles from './page.module.css';
 
+// Force dynamic rendering — page fetches live DB data
+export const dynamic = 'force-dynamic';
+
 async function getHomeData() {
   await connectDB();
   const [allProducts, categories] = await Promise.all([
