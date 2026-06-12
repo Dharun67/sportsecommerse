@@ -193,7 +193,6 @@ export default async function Home() {
           </div>
         </div>
       </section>
-
       {/* Flash Sale */}
       <section className={styles.flashSale}>
         <div className={styles.container}>
